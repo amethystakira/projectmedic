@@ -1,6 +1,12 @@
 # ProjectMedic
 
-A Node.js project health checker that identifies missing or misconfigured project metadata and files.
+ProjectMedic is a Node.js CLI and JavaScript API for spotting missing repository files and incomplete package metadata. It reports what passed and what needs attention without changing your project.
+
+```bash
+npx projectmedic .
+```
+
+Requires Node.js 22+. Use `--json` for a machine-readable report. [View the published package on npm](https://www.npmjs.com/package/projectmedic).
 
 ## Features
 
@@ -11,10 +17,6 @@ A Node.js project health checker that identifies missing or misconfigured projec
 - Checks for a Node.js version requirement
 - Provides a JavaScript API and command-line interface
 - Supports JSON output
-
-## Requirements
-
-- Node.js 22 or later
 
 ## Installation and Usage
 
